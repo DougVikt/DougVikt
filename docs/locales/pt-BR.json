@@ -91,7 +91,7 @@
   "project.9.desc": "É um CLI para transformar o comando startapp padrão do Django. Ao invés de estrutura genérica padrão, e so escolher a arquitetura ou cria sua propria",
   
   "project.10.title": "App Agendamento",
-  "project.10.desc": "Sistema web completo para gerenciamento de agendamentos desenvolvido com Python/Flask. Permite que a central de atendimento agende horarios com colaboradores, que cada colaborador gerencie sua propria agenda, e que administradores tenham controle total sobre os dados.",
+  "project.10.desc": "Sistema web de agendamento para intranet, migrado do app Flask original para Django. A central de atendimento escolhe o profissional e reserva um horário livre; cada profissional mantém a própria grade, acompanha a agenda e atualiza o status dos atendimentos; a recepção consulta os agendados e o histórico; e o administrador aprova os cadastros.",
   
   "project.11.title": "DataSwitch",
   "project.11.desc": "Site conversor de dados e legendas , feito com React pensado na segurança dos arquivos enviados pelos usuarios e 100% com arquitetura client-side (lado do cliente). Com conversões para tipos de de arquivo JSON, CSV, XLSX, SQL, entre outros",
@@ -101,6 +101,9 @@
   
   "project.13.title":"Caminho do Desenvolvedor",
   "project.13.desc":"Este repositório é o seu mapa para entrar na área de tecnologia com um rumo claro. Não é mais uma lista interminável de links, nem um daqueles roadmaps genéricos que jogam duzentos tópicos na sua tela e dizem 'estude isso'. Aqui você encontra guias completos de estudo — cada um escrito como se um professor estivesse ao seu lado, explicando o que estudar, como estudar e quando estudar.",
+  
+  "project.14.title":"Drix - Assistente de IA portatil",
+  "project.14.desc":"Assistente de IA portátil que roda diretamente a partir de um HD/SSD externo, sem instalar nada no computador host. Inclui o motor Ollama, interface web leve, modos via terminal e sem interface gráfica (headless), memória persistente, agentes, suporte para download de mídia via URL , visualização e download de mapas offline , tudo em uma base de conhecimento local (RAG).",
   
   "exp.1.title": "Engenharia de Software",
   "exp.1.company": "Cruzeiro do Sul",

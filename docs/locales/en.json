@@ -91,7 +91,7 @@
   "project.9.desc": "A CLI tool that transforms Django's default startapp command. Choose your architecture or create your own instead of the generic structure.",
   
   "project.10.title": "Appointment App",
-  "project.10.desc": "Complete web system for appointment management built with Python/Flask. Allows scheduling, staff management, and full admin control.",
+  "project.10.desc": "A web-based scheduling system for an intranet, migrated from an original Flask application to Django. The service center selects a professional and books an available time slot; each professional manages their own schedule, tracks appointments, and updates the status of service sessions; the reception desk can view scheduled appointments and history; and the administrator approves new user registrations.",
   
   "project.11.title": "DataSwitch",
   "project.11.desc": "Data and subtitle converter site built with React, focused on file security with 100% client-side architecture. Supports JSON, CSV, XLSX, SQL and more.",
@@ -102,6 +102,10 @@
   "project.13.title":"Developer Path",
   "project.13.desc":"This repository is your roadmap for entering the tech field with a clear direction. It’s not just another endless list of links, nor is it one of those generic roadmaps that throw two hundred topics at you and say, 'Study this'. Here you’ll find comprehensive study guides—each written as if a teacher were right beside you, explaining what to study, how to study, and when to study.",
   
+  "project.14.title":"Drix - Portable AI Assistant",
+  "project.14.desc":"A portable AI assistant that runs directly from an external HDD/SSD, without requiring any installation on the host computer. It includes the Ollama engine, a lightweight web interface, terminal-based and headless (non-GUI) modes, persistent memory, agents, support for downloading media via URL, and the ability to view and download offline maps—all integrated into a local knowledge base (RAG).",
+  
+
   "exp.1.title": "Software Engineer",
   "exp.1.company": "Cruzeiro do Sul",
   "exp.1.period": "2026-2030",

@@ -18,10 +18,11 @@ const skills = [
     {
         categoryKey: "skills.category.frontend",
         technologies: [
-            { name: "React", level: 10 },
-            { name: "JavaScript", level: 15 },
-            { name: "HTML5 & CSS3", level: 30 },
-            { name: "Bootstrap", level: 65 }
+            { name: "React", level: 17 },
+            { name: "JavaScript", level: 35 },
+            { name: "HTML5 & CSS3", level: 40 },
+            { name: "Bootstrap", level: 65 },
+            { name: "Tailwind CSS" ,level: 12 },
         ]
     },
     {
@@ -29,9 +30,10 @@ const skills = [
         technologies: [
             { name: "Python", level: 76 },
             { name: "Django", level: 35 },
-            { name: "RESTful APIs", level: 12 },
+            { name: "RESTful APIs", level: 22 },
             { name: "SQL", level: 40 },
             { name: "PHP", level: 32 },
+            { name: "Node" , level: 45 },
         ]
     },
     {
@@ -39,7 +41,7 @@ const skills = [
         technologies: [
             { name: "MongoDB", level: 10 },
             { name: "MySQL", level: 75 },
-            { name: "PostgreSQL", level: 10 },
+            { name: "PostgreSQL", level: 20 },
             { name: "Oracle", level: 12 }
         ]
     },
@@ -50,7 +52,7 @@ const skills = [
             { name: "Windows", level: 75 },
             { name: "Linux", level: 25 },
             { name: "UE/UX", level: 34 },
-            { name: "Docker", level: 12 }
+            { name: "Docker", level: 22 }
             
         ]
     }
@@ -62,7 +64,7 @@ const projects = [
         id: 1,
         titleKey: "project.1.title",
         descriptionKey: "project.1.desc",
-        image: "img/snake.gif",
+        image: "midea/gif/snake.gif",
         tags: ["Python", "Game"],
         github: "https://github.com/DougVikt/GAMES",
         featured: false,
@@ -72,7 +74,7 @@ const projects = [
         id: 2,
         titleKey: "project.2.title",
         descriptionKey: "project.2.desc",
-        image: "img/ploop.gif",
+        image: "midea/gif/ploop.gif",
         tags: ["Python", "Game"],
         github: "https://github.com/DougVikt/GAMES",
         featured: false,
@@ -82,7 +84,7 @@ const projects = [
         id: 3,
         titleKey: "project.3.title",
         descriptionKey: "project.3.desc",
-        image: "img/adv.gif",
+        image: "midea/gif/adv.gif",
         tags: ["c#", "Game"],
         github: "https://github.com/DougVikt/GAMES",
         featured: false,
@@ -92,7 +94,7 @@ const projects = [
         id: 4,
         titleKey: "project.4.title",
         descriptionKey: "project.4.desc",
-        image: "img/logo_biblio_amanaje.png",
+        image: "midea/img/logo_biblio_amanaje.png",
         tags: ["HTML","Css","Bootstrap","JavaScript","PHP","Site"],
         github: "https://github.com/DougVikt/SITE_GERENT_BIBLIOTECA",
         featured: false,
@@ -102,7 +104,7 @@ const projects = [
         id: 5,
         titleKey: "project.5.title",
         descriptionKey: "project.5.desc",
-        image: "img/logo_vaudio.jpg",
+        image: "midea/img/logo_vaudio.jpg",
         tags: ["Python", "App desktop"],
         github: "https://github.com/DougVikt/APP_V-AUDIO",
         featured: false,
@@ -112,7 +114,7 @@ const projects = [
         id: 6,
         titleKey: "project.6.title",
         descriptionKey: "project.6.desc",
-        image: "img/logo_ticlean.jpg",
+        image: "midea/img/logo_ticlean.jpg",
         tags: ["Python", "App desktop"],
         github: "https://github.com/DougVikt/Acessorios_de_TI",
         featured: false,
@@ -122,7 +124,7 @@ const projects = [
         id: 7,
         titleKey: "project.7.title",
         descriptionKey: "project.7.desc",
-        image: "img/sm_site.gif",
+        image: "midea/gif/sm_site.gif",
         tags: ["Html","Css","JavaScript","Django","Bootstrap","Site"],
         github: "https://github.com/DougVikt/SintoniaMental",
         demo: "https://sintoniamental.onrender.com",
@@ -133,7 +135,7 @@ const projects = [
         id: 8,
         titleKey: "project.8.title",
         descriptionKey: "project.8.desc",
-        image: "img/api.jpeg",
+        image: "midea/img/api.jpeg",
         tags: ["Python", "Django","Django Rest Framework"],
         github: "https://github.com/DougVikt/API-CineReserve",
         featured: false,
@@ -143,7 +145,7 @@ const projects = [
         id:9,
         titleKey: "project.9.title",
         descriptionKey: "project.9.desc",
-        image:"img/dj-reframe.jpeg",
+        image:"midea/img/dj-reframe.jpeg",
         tags:["Python","Django","Pacote Pypi" , "CLI"],
         github:"https://github.com/DougVikt/dj-reframe",
         featured: true,
@@ -154,8 +156,8 @@ const projects = [
         id:10,
         titleKey: "project.10.title",
         descriptionKey: "project.10.desc",
-        image:"img/app_agendamento.gif",
-        tags:["Python","Flask","Web" , "Intranet"],
+        image:"midea/gif/app_agendamento.gif",
+        tags:["Python","Django","Web" , "Intranet"],
         github:"https://github.com/DougVikt/app_agendamento",
         featured: false,
         doc:false
@@ -165,7 +167,7 @@ const projects = [
         id:11,
         titleKey: "project.11.title",
         descriptionKey: "project.11.desc",
-        image:"img/dataswitch.gif",
+        image:"midea/gif/dataswitch.gif",
         tags:["React","Web"],
         site:"https://dataswitch.com.br",
         github:"",
@@ -176,7 +178,7 @@ const projects = [
         id:12,
         titleKey: "project.12.title",
         descriptionKey: "project.12.desc",
-        image:"img/commit_pattern.png",
+        image:"midea/img/commit_pattern.png",
         tags:["Commits","Documentation"],
         site:"",
         github:"https://github.com/DougVikt/commit_pattern",
@@ -187,12 +189,23 @@ const projects = [
         id:13,
         titleKey: "project.13.title",
         descriptionKey: "project.13.desc",
-        image:"img/caminho_dev.png",
+        image:"midea/img/caminho_dev.png",
         tags:["Documentation","Instruction"],
         site:"",
         github:"https://github.com/DougVikt/caminho-do-desenvolvedor",
         featured: true,
         doc:true,
+    },
+    {
+        id:14,
+        titleKey: "project.14.title",
+        descriptionKey: "project.14.desc",
+        image:"midea/img/drix_logo.png",
+        tags:["IA","Portable","Python","offline/online"],
+        site:"",
+        github:"https://github.com/DougVikt/Drix_IA",
+        featured: true,
+        doc:false,
     }
 
     
